@@ -9,7 +9,10 @@
 
 ### Стандартные свойства документа
 
-![prop](img/standardProp.png)
+|Команда|Название|
+|---|---|
+|![prop](img/standard_doc.png) |![prop](img/standard_stat.png) | |
+ 
 
 так это выглядит после экспорта в \*.ini
 
