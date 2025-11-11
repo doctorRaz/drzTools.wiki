@@ -23,12 +23,27 @@
 При необходимости изменить в нескольких файлах чертежей свойства, можно воспользоваться штатной утилитой nanoCAD `BATCHPROCESS,ПАКЕТОБР` - *Пакетная обработка файлов...*
 и лиспом в одну строку
 
+Например надо в нескольких файлах изменить свойства Автор будем менять файл для импорта
+
+``` ini
+[StandardDocProperty]
+Title = 
+Subject = 
+RevisionNumber = 
+LastSavedBy = userName
+Keywords = 
+HyperlinkBase = 
+Comments = 
+Author = 
+
+[CustomDocProperties]
+
+```
+
 ```lisp
 (defun c:iif ()
   ;;import INI
-  ; (setvar "FILEDIA" 0)
   (command "drz_docprops_import" "d:\\@Developers\\Programmers\\!NET\\!docProp\\test\\боевой.ini")
-  ; (setvar "FILEDIA" 1)
    (princ)
 )
 ```
