@@ -7,6 +7,7 @@
 
 ## Назначение
 
+![prop](img/standardProp.png)
 1.  
 1.
 
