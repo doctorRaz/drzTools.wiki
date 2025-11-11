@@ -5,25 +5,58 @@
 > [!Note]
 > Утилита для nanoCAD, импорт - экспорт свойств файла DWG
 
-## О чем речь
+## Свойства DWG
 
 ### Стандартные свойства документа
 
-|Команда|Название|
+|Документ|Статистика|
 |---|---|
-|![prop](img/standard_doc.png) |![prop](img/standard_stat.png) | |
+|![prop](img/standard_doc.png) |![prop](img/standard_stat.png) | 
  
-
 так это выглядит после экспорта в \*.ini
+
+```ini
+[StandardDocProperty]
+Title = Название
+Subject = Тема
+RevisionNumber = 1
+LastSavedBy = dRz
+Keywords = ключевые слова
+HyperlinkBase = https://github.com/doctorRaz/drzTools/wiki/docProps
+Comments = Заметки\nнесколько строк
+Author = Автор
+
+[CustomDocProperties]
+
+```
 
 ### Пользовательские (кастомные) свойства документа
 
-![prop](img/customProps.png)
+|Пользовательские|
+|---|
+|![prop](img/customProps.png)|
 
 
 так это выглядит после экспорта в \*.ini
 
+```ini
+[StandardDocProperty]
+Title = 
+Subject = 
+RevisionNumber = 
+LastSavedBy = 
+Keywords = 
+HyperlinkBase = 
+Comments = 
+Author = 
 
+[CustomDocProperties]
+Число=12955
+Кириллица=тест\nперенос
+Латиница= test test
+Кириллица латиница=test тестовый
+Ключ\nперенос=кл\nюч
+```
 
 ## Возможности
 
