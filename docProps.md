@@ -1,6 +1,6 @@
 
 > [!IMPORTANT]
-> Статья в процессе написания
+> under construction
 
 > [!Note]
 > Утилита для nanoCAD, импорт - экспорт свойств файла DWG
