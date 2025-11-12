@@ -15,7 +15,7 @@
     **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)** включает нескольких самостоятельных подмодулей
     - **[docProps](https://github.com/doctorRaz/drzTools/wiki/docProps)**: импорт - экспорт свойств файла DWG. *(.Net)*
     - **[blockFix](https://github.com/doctorRaz/drzTools/wiki/blockFix)**: изменение свойств блоков и внешних ссылок *(.Net)*
-    - **[Lisp Module](https://github.com/doctorRaz/drzTools/wiki/Lisp-Module)**: лиспы написанные разными авторами и объединенные в эту сборку под общий UI
+    - **[Lisp & NET Module](https://github.com/doctorRaz/drzTools/wiki/Lisp-&-NET-Module)**: лиспы и NET утилиты написанные разными авторами и объединенные в эту сборку под общий UI
 
 ## Функциональные области
 
