@@ -2,7 +2,8 @@
 
 ## Введение
 
-Пакет **drzTools** представляет собой расширенный набор утилит для nanoCAD, включающий более 90 команд, организованных в два модуля: **[BGTOOLS](https://github.com/doctorRaz/drzTools/wiki/BGTOOLS)** и **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)**. Этот пакет предназначен для автоматизации и повышения эффективности работы с CAD-проектами.
+Пакет **drzTools** представляет собой расширенный набор утилит для nanoCAD, включающий более 90 команд, организованных в два модуля: **[BGTOOLS](https://github.com/doctorRaz/drzTools/wiki/BGTOOLS)** и **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)**. \
+Сборник предназначен для автоматизации и повышения эффективности работы с CAD-проектами.
 
 ## Архитектура пакета
 
