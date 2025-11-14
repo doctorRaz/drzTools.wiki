@@ -79,7 +79,7 @@
 |drz_log_off|LogOff BlockFix|Отключение лога BlockFix|
 |drz_log_on|LogOn BlockFix|Включение лога BlockFix|
 |drz_block_lstInfo|Команды BlockFix|Информация о доступных командах с описаниями в ком строку|
-|drz_block_home|О drzTools|Домашняя страница drzTools|
+|drz_drzTools_home|О drzTools|Домашняя страница drzTools|
 
 
 
