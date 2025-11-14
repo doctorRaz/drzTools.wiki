@@ -2,15 +2,15 @@
 
 ## Введение
 
-Пакет **drzTools** представляет собой расширенный набор утилит для nanoCAD, включающий более 90 команд, организованных в два модуля: **[BGTOOLS](https://github.com/doctorRaz/drzTools/wiki/BGTOOLS)** и **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)**. \
+Пакет **drzTools** представляет собой расширенный набор утилит для nanoCAD, включающий более 100 команд, организованных в два модуля: **[BGTOOLS](https://github.com/doctorRaz/drzTools/wiki/BGTOOLS)** и **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)**. \
 Сборник предназначен для автоматизации и повышения эффективности работы с CAD-проектами.
 
 ## Архитектура пакета
 
 Пакет **drzTools** состоит из двух модулей:
 
-- **[BGTOOLS](https://github.com/doctorRaz/drzTools/wiki/BGTOOLS)**: содержит около 30 команд, полностью интегрированных в интерфейс nanoCAD (меню, ленты, панели инструментов, командная строка). *(Lisp функции)*
-- **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)**: включает более 60 команд, большинство из которых также интегрированы в интерфейс, за исключением двух команд, доступных только через горячие клавиши.
+- **[BGTOOLS](https://github.com/doctorRaz/drzTools/wiki/BGTOOLS)**: содержит около 40 команд, полностью интегрированных в интерфейс nanoCAD (меню, ленты, панели инструментов, командная строка). *(Lisp функции)*
+- **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)**: включает более 70 команд, большинство из которых также интегрированы в интерфейс, за исключением двух команд, доступных только через горячие клавиши.
 
     **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)** включает нескольких самостоятельных подмодулей
     - **[docProps](https://github.com/doctorRaz/drzTools/wiki/docProps)**: импорт - экспорт свойств файла DWG. *(.Net)*
