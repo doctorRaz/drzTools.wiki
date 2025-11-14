@@ -49,7 +49,7 @@
 |drz_block_Explodable_No|Запретить расчленение|Запретить расчленение блока|
 |drz_block_Explodable_Yes|Разрешить расчленение|Разрешить расчленение блока|
 |drz_block_HatchBack|Штриховки назад|Штриховки позади всех|
-|drz_block_home|О drzTools|Домашняя страница drzTools|
+|drz_drzTools_home|О drzTools|Домашняя страница drzTools|
 |drz_block_LayerZero|Примитивы на слой 0|Примитивы блока на слой 0|
 |drz_block_Linetype_ByBlock|Тип линий по блоку|Тип линий примитивов по блоку|
 |drz_block_Linetype_ByLayer|Тип линий по слою|Тип линий примитивов по слою|
