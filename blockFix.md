@@ -1,5 +1,3 @@
 > [!IMPORTANT]
-> under construction
-> ![under construction](img/uc-comp.webp)
+> ![under construction](img/under-construction-sign.webp)
 
-![under construction](img/uc-comp.webp)
