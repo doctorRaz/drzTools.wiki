@@ -28,7 +28,7 @@
 
 |Документ|Статистика|
 |---|---|
-|![prop](img/standard_doc.png) |![prop](img/standard_stat.png) | 
+|![prop](img/docProps/standard_doc.png) |![prop](img/docProps/standard_stat.png) | 
  
 так это выглядит после экспорта в \*.ini
 
@@ -51,7 +51,7 @@ Author = Автор
 
 |Пользовательские|
 |---|
-|![prop](img/customProps.png)|
+|![prop](img/docProps/customProps.png)|
 
 
 так это выглядит после экспорта в \*.ini

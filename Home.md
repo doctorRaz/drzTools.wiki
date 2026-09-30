@@ -2,20 +2,20 @@
 
 ## Введение
 
-Пакет **drzTools** представляет собой расширенный набор утилит для nanoCAD, включающий более 100 команд, организованных в два модуля: **[BGTOOLS](https://github.com/doctorRaz/drzTools/wiki/BGTOOLS)** и **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)**. \
+Пакет **[drzTools](https://github.com/doctorRaz/drzTools)** представляет собой расширенный набор утилит для nanoCAD, включающий более 100 команд, организованных в два модуля: **[BGTOOLS](BGTOOLS)** и **[drzTools](drzTools)**. \
 Сборник предназначен для автоматизации и повышения эффективности работы с CAD-проектами.
 
 ## Архитектура пакета
 
-Пакет **drzTools** состоит из двух модулей:
+**[drzTools](https://github.com/doctorRaz/drzTools)** состоит из двух основных модулей:
 
-- **[BGTOOLS](https://github.com/doctorRaz/drzTools/wiki/BGTOOLS)**: содержит около 40 команд, полностью интегрированных в интерфейс nanoCAD (меню, ленты, панели инструментов, командная строка). *(Lisp функции)*
-- **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)**: включает более 70 команд, большинство из которых также интегрированы в интерфейс, за исключением двух команд, доступных только через горячие клавиши.
+- **[BGTOOLS](BGTOOLS)**: содержит около 40 команд, полностью интегрированных в интерфейс nanoCAD (меню, ленты, панели инструментов, командная строка). *(Lisp функции)*
+- **[drzTools](drzTools)**: включает более 70 команд, большинство из которых также интегрированы в интерфейс, за исключением двух команд, доступных только через горячие клавиши.
 
-    **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)** включает нескольких самостоятельных подмодулей
-    - **[docProps](https://github.com/doctorRaz/drzTools/wiki/docProps)**: импорт - экспорт свойств файла DWG. *(.Net)*
-    - **[blockFix](https://github.com/doctorRaz/drzTools/wiki/blockFix)**: изменение свойств блоков и внешних ссылок *(.Net)*
-    - **[Lisp & NET Module](https://github.com/doctorRaz/drzTools/wiki/Lisp-&-NET-Module)**: лиспы и NET утилиты написанные разными авторами и объединенные в эту сборку под общий UI
+    **[drzTools](drzTools)** включает нескольких самостоятельных подмодулей
+    - **[docProps](docProps)**: импорт - экспорт свойств файла DWG. *(.Net)*
+    - **[blockFix](blockFix)**: изменение свойств блоков и внешних ссылок *(.Net)*
+    - **[Lisp & NET Module](Lisp-&-NET-Module)**: лиспы и NET утилиты написанные разными авторами и объединенные в эту сборку под общий UI
 
 ## Функциональные области
 
@@ -42,8 +42,8 @@
 
 ## Особенности команд
 
-- **[BGTOOLS](https://github.com/doctorRaz/drzTools/wiki/BGTOOLS)**: команды с префиксом BG\*, полностью интегрированы в интерфейс.
-- **[drzTools](https://github.com/doctorRaz/drzTools/wiki/drzTools)**: команды с префиксом drz_\*, доступны через интерфейс и командную строку.
+- **[BGTOOLS](BGTOOLS)**: команды с префиксом BG\*, полностью интегрированы в интерфейс.
+- **[drzTools](drzTools)**: команды с префиксом drz_\*, доступны через интерфейс и командную строку.
 - **Командная строка**: команды с префиксом -drz_\*, предназначены для автоматизации и скриптов.
 
 **Примеры команд**
@@ -57,10 +57,10 @@
 
 Для получения подробной информации о командах и их использовании, обратитесь к документации:
 
-- **[Установка и настройка](https://github.com/doctorRaz/drzTools/wiki/Установка-и-настройка)**: инструкции по установке пакета.
-- **[BGTOOLS Module](https://github.com/doctorRaz/drzTools/wiki/BGTOOLS)**: подробное описание команд модуля BGTOOLS.
-- **[drzTools Module](https://github.com/doctorRaz/drzTools/wiki/drzTools)**: подробное описание команд модуля drzTools.
-- **[Complete Command Reference](https://github.com/doctorRaz/drzTools/wiki/Complete-Command-Reference)**: полный алфавитный список команд.
+- **[Установка и настройка](Установка-и-настройка)**: инструкции по установке пакета.
+- **[BGTOOLS Module](BGTOOLS)**: подробное описание команд модуля BGTOOLS.
+- **[drzTools Module](drzTools)**: подробное описание команд модуля drzTools.
+- **[Complete Command Reference](Complete-Command-Reference)**: полный алфавитный список команд.
 
 ## Заключение
 
